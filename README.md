@@ -36,7 +36,7 @@ Choose **Streamable HTTP** and enter `http://localhost:5000/mcp` to inspect the 
 
 1. Start the server on port 5000 using the command above.
 2. Open this workspace in VS Code with GitHub Copilot Agent mode.
-3. Use the configured MCP server at `.vscode/mcp.json`; if VS Code does not discover it immediately, reload the window.
+3. Use the server definition in the repository-root `.mcp.json`. If your MCP client does not load that file automatically, configure the same `http://localhost:5000/mcp` endpoint in the client's settings. VS Code workspace MCP configuration may need to be added locally under `.vscode/mcp.json`, which is gitignored.
 4. Ask the agent to list the compliance tools, validate a supported deduction, or read `compliance://policies/guardrails`.
 5. Confirm that remediation requests create drafts only and always require human review.
 
